@@ -12,7 +12,7 @@ let package = Package(
     ],
     dependencies: [
         .package(url: "https://github.com/IGAWorksDev/ap-APSSPSDK-SPM.git", from: "3.4.0"),
-        .package(url: "https://github.com/adfit/adfit-spm.git", exact: "3.21.20"),
+        .package(url: "https://github.com/adfit/adfit-spm.git", exact: "3.21.24"),
     ],
     targets: [
         .target(name: "APSSPMediationAdFit",
