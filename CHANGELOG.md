@@ -12,7 +12,7 @@
 | 항목 | 요구 버전 |
 |---|---|
 | **APSSPSDK (코어)** | `3.4.0` 이상 |
-| **iOS Deployment Target** | **`13.0` 이상** |
+| **iOS Deployment Target** | **`15.0` 이상** |
 | Swift Tools | `5.9` 이상 |
 | 네트워크 SDK | `AdFitSDK` |
 
@@ -20,12 +20,74 @@
 
 ```swift
 .package(url: "https://github.com/IGAWorksDev/ap-APSSPSDK-APSSPMediationAdFitAdapter-SPM.git",
-         exact: "3220700.0.0")
+         exact: "3220700.0.2")
 ```
 
 > `Other Linker Flags` 에 **`-ObjC`** 추가 필수. 미설정 시 어댑터가 런타임에 인식되지 않습니다.
 
 ---
+
+## 3220700.0.2
+
+AdFitSDK `3.22.7` 대응
+최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
+APSSPSDK `3.4.0` 이상
+
+2026-12-07
+
+
+## 3220200.0.2
+
+AdFitSDK `3.22.2` 대응
+최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
+APSSPSDK `3.4.0` 이상
+
+2026-12-07
+
+
+## 3212400.0.2
+
+AdFitSDK `3.21.24` 대응 · SPM 개별 배포 시작
+최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
+APSSPSDK `3.4.0` 이상
+
+2026-12-07
+
+
+## 3212000.0.2
+
+AdFitSDK `3.21.20` 대응
+최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
+APSSPSDK `3.4.0` 이상
+
+2026-12-07
+
+
+## 3211500.0.2
+
+AdFitSDK `3.21.15` 대응
+최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
+APSSPSDK `3.4.0` 이상
+
+2026-12-07
+
+
+## 3211300.0.2
+
+AdFitSDK `3.21.13` 대응
+최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
+APSSPSDK `3.4.0` 이상
+
+2026-12-07
+
+
+## 3210600.0.2
+
+AdFitSDK `3.21.6` 대응
+최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
+APSSPSDK `3.4.0` 이상
+
+2026-12-07
 
 ## 3220700.0.0
 
