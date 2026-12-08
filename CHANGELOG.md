@@ -38,7 +38,7 @@
 
 AdFitSDK `3.22.7` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -47,7 +47,7 @@ APSSPSDK `3.4.0` 이상
 
 AdFitSDK `3.22.2` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -56,7 +56,7 @@ APSSPSDK `3.4.0` 이상
 
 AdFitSDK `3.21.24` 대응 · SPM 개별 배포 시작
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -65,7 +65,7 @@ APSSPSDK `3.4.0` 이상
 
 AdFitSDK `3.21.20` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -74,7 +74,7 @@ APSSPSDK `3.4.0` 이상
 
 AdFitSDK `3.21.15` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -83,7 +83,7 @@ APSSPSDK `3.4.0` 이상
 
 AdFitSDK `3.21.13` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -92,7 +92,7 @@ APSSPSDK `3.4.0` 이상
 
 AdFitSDK `3.21.6` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -100,7 +100,7 @@ APSSPSDK `3.4.0` 이상
 
 AdFitSDK `3.22.7` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -117,7 +117,7 @@ APSSPSDK `3.4.0` 이상
 
 AdFitSDK `3.22.2` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -134,7 +134,7 @@ APSSPSDK `3.4.0` 이상
 
 AdFitSDK `3.21.24` 대응 · SPM 개별 배포 시작
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -159,7 +159,7 @@ APSSPSDK `3.4.0` 이상
 
 AdFitSDK `3.21.20` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -184,7 +184,7 @@ APSSPSDK `3.4.0` 이상
 
 AdFitSDK `3.21.15` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -209,7 +209,7 @@ APSSPSDK `3.4.0` 이상
 
 AdFitSDK `3.21.13` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -234,7 +234,7 @@ APSSPSDK `3.4.0` 이상
 
 AdFitSDK `3.21.6` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
